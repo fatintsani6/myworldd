@@ -26,7 +26,7 @@
       }
 
       let pct = 0;
-      const messages = ['Menjelajahi kedalaman', 'Melepaskan gelembung', 'Menangkap cahaya', 'Hampir sampai'];
+      const messages = ['Charting the depths', 'Releasing bubbles', 'Catching the light', 'Almost ashore'];
       let mIndex = 0;
 
       const interval = setInterval(() => {
@@ -78,14 +78,14 @@
 
     const data = (SETTINGS.memories && SETTINGS.memories.length)
       ? SETTINGS.memories
-      : [{ depth: '4m', year: 'Bab Satu', title: 'Kenangan yang layak disimpan', text: 'Tambahkan kenanganmu di config/settings.js.' }];
+      : [{ depth: '4m', year: 'Chapter One', title: 'A memory worth keeping', text: 'Add your memory in config/settings.js.' }];
 
     list.innerHTML = `
       <div class="memories__spine" aria-hidden="true"><div class="memories__spine-fill"></div></div>
     ` + data.map((m) => `
       <div class="memory-item">
         <div class="memory-item__node"><span class="memory-item__node-dot"></span></div>
-        <div class="memory-item__depth">${escapeHtml(m.depth)} di bawah permukaan</div>
+        <div class="memory-item__depth">${escapeHtml(m.depth)} below surface</div>
         <div class="memory-item__card">
           <div class="memory-item__year">${escapeHtml(m.year)}</div>
           <h3 class="memory-item__title">${escapeHtml(m.title)}</h3>
@@ -187,7 +187,7 @@
     // Set up WhatsApp link if configured
     if (whatsappBtn && window.OCEAN_SETTINGS.whatsappNumber) {
       const num = window.OCEAN_SETTINGS.whatsappNumber;
-      const msg = encodeURIComponent(window.OCEAN_SETTINGS.whatsappMessage || "Hai!");
+      const msg = encodeURIComponent(window.OCEAN_SETTINGS.whatsappMessage || "Hi!");
       whatsappBtn.href = `https://wa.me/${num}?text=${msg}`;
     }
     
@@ -202,7 +202,7 @@
             if (signoff) {
               signoff.style.opacity = '0';
               setTimeout(() => {
-                signoff.textContent = 'Harapan terkabul.';
+                signoff.textContent = 'Wish granted.';
                 signoff.style.opacity = '1';
                 // Reveal whatsapp button
                 if (whatsappBtnWrap && window.OCEAN_SETTINGS.whatsappNumber) {

@@ -52,7 +52,7 @@
     el.setAttribute('data-index', String(index));
     el.setAttribute('role', 'button');
     el.setAttribute('tabindex', '0');
-    el.setAttribute('aria-label', `Buka foto: ${item.caption}`);
+    el.setAttribute('aria-label', `Open photo: ${item.caption}`);
     el.innerHTML = `
       ${mediaMarkup(item, index, false)}
       <div class="gallery__overlay">
@@ -73,7 +73,7 @@
     if (!photos.length) {
       return [1,2,3,4,5,6,7,8].map((n) => ({
         id: `g${n}`,
-        caption: 'Tambahkan keterangan untuk kenangan ini',
+        caption: 'Add a caption for this memory',
         src: null
       }));
     }

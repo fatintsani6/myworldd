@@ -46,14 +46,14 @@ const MUSIC_TRACKS = [
    Nama file harus:  img1.jpeg  img2.jpeg  … img8.jpeg
    Ganti caption (keterangan foto) di setiap baris.               */
 const GALLERY_PHOTOS = [
-  { file: "img1.jpeg", caption: "Senyummu selalu bisa membuat hariku lebih baik." },  // ← GANTI CAPTION
-  { file: "img2.jpeg", caption: "Kamu alasan hatiku terasa begitu penuh." },
-  { file: "img3.jpeg", caption: "Setiap detik bersamamu selalu jadi favoritku." },
-  { file: "img4.jpeg", caption: "Banyak orang mencari kebahagiaan, aku menemukannya dalam dirimu." },
-  { file: "img5.jpeg", caption: "Kamu mengubah hari-hariku yang biasa menjadi istimewa." },
-  { file: "img6.jpeg", caption: "Hatiku merasa paling tenang saat bersamamu." },
-  { file: "img7.jpeg", caption: "Jika bisa mengulang satu momen, aku akan selalu memilih kita." },
-  { file: "img8.jpeg", caption: "Kamu tetap orang favoritku, selalu." },
+  { file: "img1.jpeg", caption: "Your smile can make my whole day better." },  // ← GANTI CAPTION
+  { file: "img2.jpeg", caption: "You're the reason my heart feels so full." },
+  { file: "img3.jpeg", caption: "Every second with you is a favorite." },
+  { file: "img4.jpeg", caption: "I found my happiness in you." },
+  { file: "img5.jpeg", caption: "You make ordinary days feel special." },
+  { file: "img6.jpeg", caption: "I feel most at ease when I'm with you." },
+  { file: "img7.jpeg", caption: "If I could relive one moment, I'd choose us." },
+  { file: "img8.jpeg", caption: "You're still my favorite person." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -62,10 +62,10 @@ const GALLERY_PHOTOS = [
    Setiap string adalah satu paragraf.
    Bisa ditambah atau dikurangi paragrafnya.                       */
 const LETTER_PARAGRAPHS = [
-  "Aku ingin mengirim pesan ini seperti para pelaut zaman dulu mengirim kabar ke rumah — disegel, dihanyutkan, lalu berharap pesan ini menemukan jalannya kepadamu.",
-  "Hari ini adalah harimu. Semoga semuanya terasa santai, hangat, dan dipenuhi hal-hal kecil yang menyenangkan. Kamu pantas mendapatkan semua kebahagiaan ini.",
-  "Terima kasih sudah menjadi seseorang yang membuat hari-hari biasa terasa istimewa dan layak dikenang. Sudut kecil di internet ini adalah caraku untuk menyampaikan betapa berartinya dirimu.",
-  "Apa pun yang kamu lakukan hari ini, semoga kamu dikelilingi orang-orang yang menyayangimu. Selamat ulang tahun, Nabila.",
+  "I wanted to send this the way old sailors sent word home — sealed up, set adrift, and trusted to find its way to you.",
+  "Today is your day. I hope it's easy, warm, and full of little things that make you smile. You deserve all of that.",
+  "Thank you for making ordinary days feel worth remembering. This little corner of the internet is just my way of saying you mean a lot to me.",
+  "Whatever you do today, I hope you're surrounded by people who love you. Happy birthday, Nabila.",
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -78,27 +78,27 @@ const LETTER_PARAGRAPHS = [
 const MEMORIES = [
   {
     depth: "2m",
-    year:  "Bab Satu",
-    title: "Awal Segalanya",
-    text:  "Saat semuanya terasa tepat dan perlahan mulai masuk akal.",
+    year:  "Chapter One",
+    title: "Where It All Started",
+    text:  "That moment when everything just clicked and started to make sense.",
   },
   {
     depth: "8m",
-    year:  "Bab Dua",
-    title: "Hari-Hari Sederhana",
-    text:  "Hanya kamu, aku, dan momen-momen sederhana yang ternyata begitu berarti.",
+    year:  "Chapter Two",
+    title: "The Quiet Days",
+    text:  "Just you, me, and the little moments that ended up meaning everything.",
   },
   {
     depth: "16m",
-    year:  "Bab Tiga",
-    title: "Melewati Badai",
-    text:  "Kita pernah melewati hari-hari sulit, tetapi selalu menemukan jalan kembali.",
+    year:  "Chapter Three",
+    title: "Through the Storms",
+    text:  "We've had rough days, but somehow we always found our way back.",
   },
   {
     depth: "24m",
-    year:  "Bab Empat",
-    title: "Menemukan Cahaya",
-    text:  "Kamu adalah bagian paling terang dalam perjalananku, bahkan di tengah lautan terdalam.",
+    year:  "Chapter Four",
+    title: "Finding the Light",
+    text:  "You're the brightest part of my journey, even in the deepest waters.",
   },
 ];
 
@@ -108,12 +108,12 @@ const MEMORIES = [
    icon: wave | shell | star | compass | anchor | heart
    text: isi ucapannya                                            */
 const WISHES = [
-  { icon: "wave",    text: "Semoga tahun ini membawa ketenangan seluas samudra dan kebaikan hatimu yang begitu dalam." },
-  { icon: "shell",   text: "Semoga hari-harimu cerah seperti matahari di atas air dan malammu setenang ombak yang surut." },
-  { icon: "star",    text: "Semoga setiap harapan kecilmu terwujud tepat saat kamu paling membutuhkannya." },
-  { icon: "compass", text: "Ke mana pun tahun ini membawamu, semoga kamu selalu menemukan jalan kembali kepada orang-orang yang menyayangimu." },
-  { icon: "anchor",  text: "Tetaplah kuat, bersyukur, dan teruslah menjadi dirimu yang begitu istimewa." },
-  { icon: "heart",   text: "Selamat ulang tahun — semoga ada banyak kenangan indah untuk disimpan tahun ini." },
+  { icon: "wave",    text: "Selamat ulang tahun, Nabila! Semoga hari ini menyenangkan." },
+  { icon: "shell",   text: "Semoga banyak hal kecil yang bikin kamu senyum hari ini." },
+  { icon: "star",    text: "Semoga yang kamu harapkan pelan-pelan jadi nyata." },
+  { icon: "compass", text: "Semoga tahun ini lebih banyak serunya daripada dramanya." },
+  { icon: "anchor",  text: "Makin dewasa, tapi jangan kehilangan serunya, ya." },
+  { icon: "heart",   text: "Pokoknya, semoga kamu bahagia. Happy birthday!" },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -127,7 +127,7 @@ const WISHES = [
    Nomor WA untuk membalas pesan setelah lilin ditiup.
    Gunakan format internasional tanpa tanda + (contoh: 62812...) */
 const WHATSAPP_NUMBER = "6281234567890";   // ← GANTI NOMOR WA YANG ORDER
-const WHATSAPP_MESSAGE = "Hai, aku baru saja membuka botolnya. Terima kasih sudah membuat hariku istimewa! ✨"; // ← GANTI PESAN OTOMATIS
+const WHATSAPP_MESSAGE = "Hey, I just opened the bottle. Thanks for making my day! ✨"; // ← GANTI PESAN OTOMATIS
 
 window.OCEAN_SETTINGS = {
     recipientName:    String(RECIPIENT_NAME),

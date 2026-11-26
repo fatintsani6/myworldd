@@ -17,8 +17,8 @@
 
   function injectPlayerHTML() {
     const html = `
-      <div class="music-player" role="region" aria-label="Pemutar musik latar">
-        <button class="music-player__fab" aria-label="Tampilkan atau sembunyikan pemutar musik" aria-expanded="false">
+      <div class="music-player" role="region" aria-label="Background music player">
+        <button class="music-player__fab" aria-label="Toggle music player" aria-expanded="false">
           <span class="music-player__fab-icon music-player__fab-icon--note">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
           </span>
@@ -29,13 +29,13 @@
         </button>
         <div class="music-player__card" aria-hidden="true">
           <div class="music-player__cover-wrap">
-            <img class="music-player__cover" src="" alt="Sampul album">
+            <img class="music-player__cover" src="" alt="Album cover">
           </div>
           <div class="music-player__meta">
             <span class="music-player__title"></span>
             <span class="music-player__artist"></span>
           </div>
-          <div class="music-player__progress" role="progressbar" aria-label="Progres lagu">
+          <div class="music-player__progress" role="progressbar" aria-label="Track progress">
             <div class="music-player__progress-fill"></div>
           </div>
           <div class="music-player__time-row">
@@ -43,13 +43,13 @@
             <span class="music-player__time-dur">0:00</span>
           </div>
           <div class="music-player__bar">
-            <button class="music-player__prev" aria-label="Lagu sebelumnya">
+            <button class="music-player__prev" aria-label="Previous track">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
             </button>
-            <button class="music-player__toggle" aria-label="Putar musik">
+            <button class="music-player__toggle" aria-label="Play music">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
             </button>
-            <button class="music-player__next" aria-label="Lagu berikutnya">
+            <button class="music-player__next" aria-label="Next track">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zm2.5-6 8.5 6V6H16v12z"/></svg>
             </button>
           </div>
@@ -96,9 +96,9 @@
     // ── Populate cover & meta ───────────────────────────────
     if (coverImg && track.cover) {
       coverImg.src = track.cover;
-      coverImg.alt = track.title || 'Sampul album';
+      coverImg.alt = track.title || 'Album cover';
     }
-    if (titleEl)  titleEl.textContent  = track.title  || 'Putar musik';
+    if (titleEl)  titleEl.textContent  = track.title  || 'Play music';
     if (artistEl) artistEl.textContent = track.artist || '';
 
     // ── Time ────────────────────────────────────────────────
@@ -131,7 +131,7 @@
       isPlaying = playing;
       player.classList.toggle('is-playing', playing);
       toggleBtn.innerHTML = playing ? iconPause() : iconPlay();
-      toggleBtn.setAttribute('aria-label', playing ? 'Jeda musik' : 'Putar musik');
+      toggleBtn.setAttribute('aria-label', playing ? 'Pause music' : 'Play music');
     }
 
     async function play() {
